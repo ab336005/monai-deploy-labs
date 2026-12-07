@@ -1,0 +1,2 @@
+0882032 Lab 1: increase Gaussian sigma to 2.0
+b37d094 Bump version: 3.4.0 → 3.5.0

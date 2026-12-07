@@ -1,0 +1,13 @@
+diff --git a/examples/apps/simple_imaging_app/gaussian_operator.py b/examples/apps/simple_imaging_app/gaussian_operator.py
+index 64f4014..2252f90 100644
+--- a/examples/apps/simple_imaging_app/gaussian_operator.py
++++ b/examples/apps/simple_imaging_app/gaussian_operator.py
+@@ -45,7 +45,7 @@ class GaussianOperator(Operator):
+         # the default value by `param()` in `setup()` will be ignored.
+         # (you can just call `spec.param("sigma_default")` in `setup()` to use the
+         # default value)
+-        self.sigma_default = 0.2
++        self.sigma_default = 2.0
+         self.channel_axis = 2
+ 
+         # Need to call the base class constructor last
