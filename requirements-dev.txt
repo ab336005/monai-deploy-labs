@@ -2,6 +2,9 @@
 # Pin build tooling used by MONAI Deploy SDK 3.5.0 legacy pkg_resources import.
 setuptools>=59.5.0,<81
 -r requirements-min.txt
+# Keep Holoscan in the version family verified with the MONAI Deploy 3.5.0 labs.
+holoscan-cu12==3.10.0
+holoscan-cli==3.10.0
 flake8>=3.8.1
 flake8-bugbear
 flake8-comprehensions
@@ -11,7 +14,7 @@ mccabe
 pep8-naming
 pycodestyle
 pyflakes
-black
+black==25.1.0
 isort==6.0.1
 pytype>=2020.6.1; platform_system != "Windows"
 mypy>=0.790
