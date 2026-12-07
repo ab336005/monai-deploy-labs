@@ -45,7 +45,7 @@ class GaussianOperator(Operator):
         # the default value by `param()` in `setup()` will be ignored.
         # (you can just call `spec.param("sigma_default")` in `setup()` to use the
         # default value)
-        self.sigma_default = 0.2
+        self.sigma_default = 2.0
         self.channel_axis = 2
 
         # Need to call the base class constructor last
